@@ -1,11 +1,12 @@
-# MazyOS — Sistema operacional do negócio
+# Noah's Phonics Ark — MazyOS
 
-Sua empresa roda em cima desse arquivo. Aqui ficam as regras de operação
-do MazyOS — como o Claude lê o contexto, aprende com correções, mantém
-tudo atualizado e cria skills novas conforme a operação evolui.
+Sistema operacional do **Noah's Phonics Ark** — programa de literacia em
+inglês para crianças bilíngues brasileiras (perfil: solopreneur).
+Aqui ficam as regras de operação do MazyOS — como o Claude lê o contexto,
+aprende com correções, mantém tudo atualizado e cria skills novas conforme
+a operação evolui.
 
-Esse arquivo é editável. Quando o `/instalar` rodar, ele complementa o
-final dessa página com as regras específicas do seu negócio.
+Esse arquivo é editável.
 
 ---
 
@@ -113,3 +114,99 @@ Quando o usuário pedir skill nova:
 4. Se a skill precisar de arquivos de apoio (templates, exemplos),
    criar dentro da pasta da skill
 5. Seguir o fluxo da skill-creator nativa do Claude Code
+
+---
+
+## Contexto específico — Noah's Phonics Ark
+
+### O que é esse workspace
+
+Operação digital do **Noah's Phonics Ark Literacy Method** — programa de
+literacia premium baseado em histórias, fundado por **Stephen McCormack**
+(irlandês, baseado em Goiânia/GO). Aqui se produz landing pages, carrosséis,
+peças estáticas, roteiros pra Reels e estrutura de tráfego pago.
+
+### O funil real
+
+1. **Tráfego pago** (Meta Ads, R$2.100–3.000/mês — já performa 5,01% CTR)
+2. **Isca:** aula experimental R$35, 50 min, Kiwify (pay.kiwify.com.br/Ri0qReh)
+3. **Produto principal:** **programa de 12 semanas por R$1.000** (à vista 10% off ou parcelado)
+4. **Jornada longa:** 6 programas progressivos de 12 semanas
+
+**Estrutura de pastas:**
+- `_memoria/` — quem somos, como o Stephen fala, o que tá em foco
+- `identidade/` — cores, fontes, logo, direção estética (Usborne/Scholastic)
+- `marketing/` — conteúdo, SEO, campanhas (saída das skills)
+- `saidas/` — análises, emails, documentos pontuais
+- `dados/` — arquivos a analisar (CSV, PDF, planilha)
+- `scripts/` — utilitários
+- `templates/` — moldes pra novas skills e perfis
+
+### Quem é a voz
+
+**Stephen** é o fundador, professor e voz oficial do método — falante nativo
+de inglês irlandês, com PGCE Primary (Cardiff Met), QTS britânico, 15 anos
+de ensino e 6 anos em primary britânica ministrando Systematic Synthetic
+Phonics. Mesmo quando a estrutura digital opera o MazyOS, **toda peça de
+conteúdo é escrita como o Stephen falaria** — voz calibrada em
+`_memoria/preferencias.md`. Tom: profissional mas caloroso, autoridade
+educacional acessível, focado nos pais, honesto.
+
+### Princípios editoriais centrais
+
+1. **Literacia ≠ inglês.** Toda peça reforça que isso **não é curso de
+   inglês**. É alfabetização estruturada — leitura de verdade pelos sons
+   (Systematic Synthetic Phonics britânica), não memorização. Se uma peça
+   pudesse ser confundida com "mais um curso de inglês infantil colorido",
+   **está errada**.
+
+2. **Programa baseado em histórias.** A partir de maio/2025 o produto
+   evoluiu pra programa narrativo com personagens recorrentes,
+   aprendizado em espiral e materiais Canva com sistema visual fixo.
+   Esse diferencial ainda está subexplorado em conteúdo — alta prioridade.
+
+3. **Autoridade britânica autêntica.** PGCE, QTS, nativo, currículo
+   nacional do UK. Usar onde quebra objeção, sem enfiar à força.
+
+4. **Não associar.** Conteúdo superficial, promessas falsas, imagem
+   genérica de "aula particular avulsa".
+
+### Filtro estético
+
+Toda peça visual passa pelo filtro **Usborne / Scholastic** — publicação
+infantil **premium, acolhedora, literária, centrada na criança**. Se
+parecer ESL colorido genérico ou "curso de inglês kids", refazer.
+Detalhes em `identidade/design-guide.md`.
+
+### Regras do sistema
+
+- Conteúdo novo salvar em `marketing/conteudo/<tipo>-<tema>-<data>/`
+- Peças pra tráfego pago da aula experimental ficam em `marketing/campanhas/aula-experimental/`
+- Materiais do programa de 12 semanas em `marketing/programa-12-semanas/`
+- Toda landing page, carrossel ou peça lê `identidade/design-guide.md` **antes** de gerar visual
+- Toda copy lê `_memoria/preferencias.md` pra calibrar voz do Stephen
+- Quando o design guide tiver decisão nova (hex exato, fonte definida, regra), **atualizar o arquivo na hora** pra próxima peça herdar
+- **Materiais Canva são fonte da verdade visual operacional** — paleta e fontes finalizadas lá devem ser importadas pro design-guide
+
+### Metas de referência (do contrato MP Assessoria)
+
+- 3 meses: 10–15 alunos ativos
+- 6 meses: 25–40 alunos, primeiros professores contratados
+- 12 meses: **50–70 alunos**, equipe formada
+- Hoje: **4 alunos ativos**
+
+### Ferramentas conectadas
+
+- [x] Kiwify (checkout aula experimental e parcelamento do programa de 12 semanas)
+- [x] Zoom (aulas online)
+- [x] Instagram (@noahsphonicsark — conteúdo orgânico)
+- [x] Facebook (Noah's Phonics Ark — página de negócios)
+- [x] Meta Ads (tráfego pago)
+- [x] Google Drive (materiais)
+- [x] WhatsApp (atendimento — +55 62 99154-9148)
+- [x] Calendly (agendamentos)
+- [x] Canva (materiais de aula com sistema visual fixo)
+- [ ] Google Calendar
+- [ ] Notion
+
+*(Marcar conforme for instalando os MCPs.)*
