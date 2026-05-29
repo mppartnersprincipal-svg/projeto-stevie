@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ChevronDown } from "lucide-react";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Button } from "@/components/ui/Button";
 import { SplitTextReveal } from "@/components/motion/SplitTextReveal";
@@ -140,20 +139,6 @@ export function Hero() {
           </div>
         </div>
 
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.6, delay: 1.6 }}
-          className="hidden md:flex absolute bottom-2 left-1/2 -translate-x-1/2 items-center gap-2 text-xs text-ink-soft/80"
-        >
-          <motion.span
-            animate={{ y: [0, 6, 0] }}
-            transition={{ duration: 2.4, repeat: Infinity, ease: "easeInOut" }}
-          >
-            <ChevronDown size={18} strokeWidth={1.5} />
-          </motion.span>
-          Continue lendo
-        </motion.div>
       </div>
     </section>
   );

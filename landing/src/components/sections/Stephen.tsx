@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Check } from "lucide-react";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { FadeUp, StaggerGroup, StaggerItem } from "@/components/motion/FadeUp";
@@ -9,25 +10,22 @@ export function Stephen() {
     <section id="stephen" className="relative py-20 sm:py-28">
       <div className="container-narrow">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
-          {/* portrait placeholder */}
+          {/* portrait */}
           <div className="lg:col-span-5">
             <FadeUp>
-              <div className="relative aspect-[4/5] w-full rounded-card overflow-hidden bg-paper-3 border border-ink/10">
-                {/* Placeholder portrait — substituir por foto profissional do Stephen */}
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="text-center px-8">
-                    <p className="font-serif text-3xl text-ink/40 italic">
-                      Stephen
-                    </p>
-                    <p className="mt-2 text-xs text-ink-soft/60 uppercase tracking-widest">
-                      Foto profissional · em breve
-                    </p>
-                  </div>
-                </div>
-                {/* corner texture */}
+              <div className="relative aspect-[4/5] w-full rounded-card overflow-hidden bg-paper-3 border border-ink/10 shadow-editorial-lifted">
+                <Image
+                  src="/characters/stephen.jpeg"
+                  alt="Stephen McCormack — fundador e professor da Noah's Phonics Ark"
+                  fill
+                  sizes="(min-width: 1024px) 40vw, 100vw"
+                  className="object-cover"
+                  priority={false}
+                />
+                {/* subtle editorial vignette */}
                 <div
                   aria-hidden
-                  className="absolute inset-0 bg-gradient-to-br from-transparent via-transparent to-sage/15"
+                  className="absolute inset-0 bg-gradient-to-tr from-ink/15 via-transparent to-transparent pointer-events-none"
                 />
               </div>
             </FadeUp>
