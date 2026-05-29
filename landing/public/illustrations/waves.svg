@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 200" fill="none" preserveAspectRatio="none" aria-hidden="true">
+  <g stroke="#1B2A4E" stroke-linecap="round" fill="none">
+    <path d="M0 60 Q90 30 180 60 T360 60 T540 60 T720 60 T900 60 T1080 60 T1260 60 T1440 60" stroke-width="1.5" opacity="0.55"/>
+    <path d="M0 100 Q90 70 180 100 T360 100 T540 100 T720 100 T900 100 T1080 100 T1260 100 T1440 100" stroke-width="1.25" opacity="0.4"/>
+    <path d="M0 140 Q90 110 180 140 T360 140 T540 140 T720 140 T900 140 T1080 140 T1260 140 T1440 140" stroke-width="1" opacity="0.28"/>
+    <path d="M0 175 Q90 150 180 175 T360 175 T540 175 T720 175 T900 175 T1080 175 T1260 175 T1440 175" stroke-width="0.75" opacity="0.18"/>
+  </g>
+</svg>

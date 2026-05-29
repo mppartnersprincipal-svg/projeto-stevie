@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" fill="none" aria-hidden="true">
+  <g stroke="#9DB39D" stroke-width="2" stroke-linecap="round" fill="none">
+    <!-- Sun rays -->
+    <line x1="60" y1="8" x2="60" y2="20"/>
+    <line x1="40" y1="14" x2="46" y2="24"/>
+    <line x1="80" y1="14" x2="74" y2="24"/>
+    <line x1="30" y1="28" x2="40" y2="32"/>
+    <line x1="90" y1="28" x2="80" y2="32"/>
+    <!-- Sun -->
+    <path d="M44 38 Q60 22 76 38" fill="none"/>
+    <!-- Book -->
+    <g stroke="#1B2A4E">
+      <path d="M22 50 Q40 44 60 50 Q80 44 98 50 L98 70 Q80 64 60 70 Q40 64 22 70 Z"/>
+      <line x1="60" y1="50" x2="60" y2="70"/>
+    </g>
+  </g>
+</svg>

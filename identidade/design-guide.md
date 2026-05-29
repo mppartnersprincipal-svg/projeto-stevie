@@ -3,7 +3,7 @@
 > Como a marca aparece em tudo que o MazyOS gera.
 > As skills de conteúdo, carrossel, peça estática e landing **leem esse arquivo antes de criar qualquer visual**.
 
-**Status atual:** manual de marca formal ainda não existe — está em desenvolvimento. As diretrizes abaixo refletem o que está definido. Paleta exata em hex, fontes específicas e regras detalhadas ficam **pendentes** e devem ser preenchidas conforme cada decisão for tomada.
+**Status atual:** manual de marca formal ainda não existe — está em desenvolvimento. As diretrizes abaixo refletem o que está definido. Paleta hex provisória e fontes propostas foram fechadas em maio/2025 para a primeira landing page (`landing/`) e seguem **abertas a revisão** quando os materiais Canva forem a referência operacional definitiva.
 
 ---
 
@@ -53,15 +53,31 @@ A partir de maio/2025, o programa passou a operar como universo narrativo. Isso 
 
 ## Cores
 
-**Direção confirmada no briefing:**
+**Paleta fechada para a landing page (provisória — alinhar com materiais Canva quando disponível):**
 
-- **Azul** — cor base. Significado: **confiança, educação**. *(hex exato a definir — pensar em azul de capa de livro infantil premium, não azul saturado de marca de tecnologia)*
+| Token | Hex | Uso |
+|---|---|---|
+| `ink` (Navy editorial) | `#1B2A4E` | Texto principal, headlines, logo, CTAs primários |
+| `ink-soft` | `#2F3E63` | Subtítulos, navegação, texto secundário |
+| `ink-deep` | `#0E1A38` | Estado hover do CTA primário |
+| `sage` | `#9DB39D` | Acentos, ícones sutis, separadores, ilustração de apoio |
+| `sage-deep` | `#6E8A6E` | Hover de acentos, micro-detalhes |
+| `sage-soft` | `#C4D2C4` | Glow / blur de fundo, gradientes editoriais |
+| `paper` | `#FBF8F1` | Fundo principal (papel de livro, **NÃO branco puro**) |
+| `paper-2` | `#F1ECDF` | Cards, seções alternadas |
+| `paper-3` | `#E8E1CF` | Caixas de placeholder, áreas com peso editorial |
+| `terracotta` | `#C97A3F` | **Acento ativo** (a partir de 2026-05) — usado em eyebrows, números, sublinhados, micro-acentos. Ainda escasso, nunca CTA primário. |
+| `terracotta-deep` | `#A85F2A` | Hover do terracotta, eyebrows escuros, números de cards |
+| `terracotta-soft` | `#E2A878` | Acento em fundo escuro (sobre `ink-night`), highlights de cabeçalho na landing |
+| `terracotta-glow` | `#F2C8A1` | Glow / shadow `terracotta-glow` em estados de hover |
+| `ink-night` | `#08122A` | Fundo das **seções editoriais escuras** (TrustBand, FinalCTA). Mais profundo que `ink-deep` — cria contraste de "página versus capa". |
 
-- **Verde e amarelo** — toques/acentos. Significado: **crescimento, otimismo**. *(hex a definir; usar com moderação como acento, não dominar a composição)*
-
-- **Texto principal:** *(pendente — preferência por preto/cinza-escuro de alto contraste, evitar texto sobre fundo colorido sem contraste forte)*
-
-- **Fundo principal:** *(pendente — provável branco ou off-white tipo papel de livro)*
+**Significados conforme briefing:**
+- **Navy (ink)** — confiança, educação, peso editorial. Azul de capa de livro Usborne — não azul saturado de tecnologia.
+- **Ink-night** — escuro editorial. Usado em faixas escuras para dar contraste e ritmo (efeito "capa de livro sobre página clara"). NÃO substitui ink como cor de texto.
+- **Sage** — crescimento, otimismo. Apoio, nunca protagonista.
+- **Terracotta** — calor, vida, leitura literária. Ativado em maio/2026 como **terceira voz** da paleta (a landing antes parecia "muito azul/bege/branco"). Acento em eyebrows, sublinhados de palavra-chave em headlines, números de cards e seam lines em seções escuras. **Nunca** vira fundo de bloco grande nem cor de CTA primário — continua sendo respiro, não protagonista.
+- **Paper** — sensação de livro físico. O branco puro `#FFFFFF` está proibido.
 
 ### Cor proibida
 
@@ -71,17 +87,20 @@ Combinações saturadas estilo "kids ESL" (rosa neon + amarelo neon + roxo). Nad
 
 ## Tipografia
 
-*(pendente — fontes ainda não definidas)*
+**Fontes fechadas para a landing page (Google Fonts, gratuitas, peso editorial):**
 
-Direção desejada: tipografia com peso editorial. Pensar em famílias usadas em livros infantis premium (serifs clássicas pra títulos, sans-serif limpa pra corpo).
+- **Títulos e destaques:** **Fraunces** — serif moderno com contraste óptico e peso de livro infantil premium. Pesos usados: 400 (regular), 500 (medium), 600 (semibold). Italic disponível para citações.
+- **Corpo, subtítulos, botões, eyebrows:** **Inter** — sans-serif workhorse, ótima legibilidade em mobile. Pesos: 400, 500, 600, 700.
+- **Peso do título:** 400–600 (nunca 700+). A leveza serif faz o trabalho — peso pesado contraria o filtro editorial.
 
-**Evitar** fontes "infantis" tipo Comic Sans, fontes manuscritas casuais, ou fontes de marca de tecnologia.
+**Hierarquia tipográfica:**
+- Display XL (Hero H1): `clamp(2.5rem, 6vw + 1rem, 5rem)` · line-height 1.05 · tracking -0.02em
+- Display LG (seções H2): `clamp(2rem, 4vw + 1rem, 3.5rem)` · line-height 1.1
+- Display MD (subseções): `clamp(1.625rem, 2.5vw + 1rem, 2.5rem)`
+- Body: 1rem–1.125rem · line-height 1.5–1.7
+- Eyebrow: 0.75rem · uppercase · tracking 0.18em · weight 600
 
-- **Títulos e destaques:** *(a definir)*
-- **Corpo, subtítulos e botões:** *(a definir)*
-- **Peso do título:** *(a definir — provável regular/semibold, não black)*
-
-**Quando uma fonte for fechada nos materiais Canva**, registrar aqui pra propagar pra todas as outras peças.
+**Evitar** fontes infantis (Comic Sans), manuscritas casuais, fontes de tecnologia. Se materiais Canva fecharem em outra família, importar de lá e atualizar este arquivo.
 
 ---
 
@@ -98,11 +117,32 @@ Direção desejada: tipografia com peso editorial. Pensar em famílias usadas em
 
 ## Elementos-chave
 
-- **Bordas:** *(a definir — provável fina, sóbria)*
-- **Border-radius dos cards:** *(a definir — preferência por radius pequeno/médio, não pílula extrema)*
-- **Botões:** *(a definir — CTA claro, alto contraste, sem efeitos 3D ou sombras grandes)*
-- **Sombras:** discretas ou ausentes — estética editorial não usa sombras pesadas
-- **Iconografia:** linha fina ou flat sóbrio. Nada de ícones cartunescos infantis
+- **Bordas:** 1px sólidas em `ink/10` (navy 10% opacity). Discretas, nunca dominantes.
+- **Border-radius dos cards:** `8px` (token `rounded-card`). Pequeno-médio — nada de pílula extrema.
+- **Border-radius dos botões:** `4px` (token `rounded-button`). Sóbrio, editorial.
+- **Botões CTA:**
+  - Primário: fundo `ink` (#1B2A4E), texto `paper` (#FBF8F1). Hover: `ink-deep` (#0E1A38) + lift de -2px.
+  - Outline: borda `ink/15`, fundo `paper`. Hover: borda `ink/40`.
+  - Tamanho mínimo touch target: 44×44px (a11y).
+- **Sombras:** apenas editoriais — `0 1px 0 rgba(27,42,78,0.06)` (shadow-editorial) ou `0 8px 24px -12px rgba(27,42,78,0.18)` (shadow-editorial-lifted no hover). Nunca sombras 3D ou grandes.
+- **Iconografia:** Lucide React, stroke-width 1.5–1.75, linha fina. Nada cartunesco.
+- **Texturas:** grão sutil de papel via SVG noise (4–6% opacity) em fundos `.paper-texture`.
+- **Easing:** `cubic-bezier(0.22, 1, 0.36, 1)` (token `ease-editorial`) — saída suave, sensação de página de livro virando.
+
+### Animações de título (decidido em 2026-05)
+
+- **Headlines de seção (h1/h2)** usam `SplitTextReveal` em `mode="char"` com `staggerChar` entre 0.012 e 0.018. Sensação editorial, não "tech-animação".
+- **Palavra-chave dentro da headline** pode receber `highlight` + `underline-warm` (terracotta semi-transparente) ou `italic text-terracotta-deep`. Sublinhado entra com o texto, sem animação separada — evita poluição.
+- **CTAs primários** ficam dentro do componente `<Magnetic strength={0.18}>` — pull sutil no cursor, honra `prefers-reduced-motion`.
+- **Cards de pain/method** usam `<TiltCard>` com `intensity ≤ 5°` — tilt 3D discreto + glare radial terracotta no hover. Nunca exagerar — saída editorial, não 3D dramático.
+- **Seções escuras** (TrustBand, FinalCTA) entram com marquee lento de credenciais em `font-serif italic` separadas por `✦` em terracotta.
+
+### Componentes-base (referência)
+
+- `motion/SplitTextReveal` — title reveal char/word, com `highlight`
+- `motion/Magnetic` — wrapper magnético do CTA
+- `motion/TiltCard` — tilt 3D + glare
+- `ui/Eyebrow` — tones `warm` (default · terracotta), `sage`, `paper` (terracotta-soft sobre fundo escuro)
 
 ---
 
@@ -121,11 +161,12 @@ Direção desejada: tipografia com peso editorial. Pensar em famílias usadas em
 
 ## Logo
 
-- **Status:** logo básico com **tema da Arca de Noé** existe
-- **Arquivo no MazyOS:** ainda não fornecido. Quando estiver pronto, salvar em `identidade/logo.png` ou `identidade/logo.svg`
-- **Versão pra fundo escuro:** pendente
-- **Onde usar:** slide final do carrossel (CTA), header da landing, peças com CTA pra aula experimental, materiais Canva
-- **Tamanho sugerido:** largura entre 120–200px nos HTMLs
+- **Status:** logo da Arca de Noé existe — navy + sage com texto "Noah's Phonics Ark" e ilustração de livro/sol abaixo
+- **Arquivo no MazyOS:** `identidade/logo.jpeg` (versão completa) + `landing/public/logo-mark.svg` (versão vetorial só do símbolo, navy + sage, sem texto)
+- **Versão pra fundo escuro:** pendente — usar versão atual com fundo claro por enquanto; aplicar em fundos navy via container `paper` com border (ver Hero da landing)
+- **Onde usar:** header da landing (60–80px altura), slide final do carrossel (CTA), peças com CTA pra aula experimental, materiais Canva
+- **Tamanho sugerido:** altura entre 40–80px em headers; 56–96px em footers; 200–400px em hero compositions
+- **Símbolo isolado:** `logo-mark.svg` serve como elemento decorativo de fundo (opacity 6%) em seções que referenciam o universo narrativo
 
 ---
 

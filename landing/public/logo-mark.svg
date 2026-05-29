@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+  <g stroke="#1B2A4E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- House on deck -->
+    <rect x="78" y="55" width="44" height="40" rx="1"/>
+    <path d="M72 55 L100 38 L128 55 Z"/>
+    <!-- Chimney -->
+    <rect x="92" y="32" width="14" height="12"/>
+    <circle cx="99" cy="38" r="2.5" stroke="#9DB39D"/>
+    <!-- House windows -->
+    <rect x="84" y="68" width="10" height="10" stroke="#9DB39D"/>
+    <rect x="106" y="68" width="10" height="10" stroke="#9DB39D"/>
+    <line x1="89" y1="68" x2="89" y2="78" stroke="#9DB39D"/>
+    <line x1="84" y1="73" x2="94" y2="73" stroke="#9DB39D"/>
+    <line x1="111" y1="68" x2="111" y2="78" stroke="#9DB39D"/>
+    <line x1="106" y1="73" x2="116" y2="73" stroke="#9DB39D"/>
+    <!-- Door -->
+    <path d="M95 95 L95 80 Q100 76 105 80 L105 95"/>
+    <!-- Boat hull -->
+    <path d="M40 100 Q40 145 100 150 Q160 145 160 100 Z" fill="#FBF8F1"/>
+    <!-- Portholes -->
+    <circle cx="70" cy="125" r="4" stroke="#9DB39D"/>
+    <circle cx="88" cy="128" r="4" stroke="#9DB39D"/>
+    <circle cx="112" cy="128" r="4" stroke="#9DB39D"/>
+    <circle cx="130" cy="125" r="4" stroke="#9DB39D"/>
+    <line x1="76" y1="125" x2="82" y2="127" stroke-dasharray="1 2"/>
+    <line x1="94" y1="128" x2="106" y2="128" stroke-dasharray="1 2"/>
+    <line x1="118" y1="127" x2="124" y2="125" stroke-dasharray="1 2"/>
+    <!-- Plank line -->
+    <line x1="42" y1="115" x2="158" y2="115"/>
+    <!-- Water waves -->
+    <path d="M28 158 Q40 152 52 158 T76 158 T100 158 T124 158 T148 158 T172 158" stroke-width="2.5"/>
+    <path d="M36 168 Q48 162 60 168 T84 168 T108 168 T132 168 T156 168 T180 168" stroke-width="2"/>
+    <!-- Splashes -->
+    <path d="M22 155 Q20 150 24 148" stroke-width="2"/>
+    <path d="M180 155 Q182 150 178 148" stroke-width="2"/>
+  </g>
+</svg>
